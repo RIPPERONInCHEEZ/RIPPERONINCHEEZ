@@ -18,5 +18,5 @@ The goal is simple:
 
 ## Links
 
-- X / Twitter: https://x.com/cheeez42
+- X / Twitter: https://x.com/cheeez
 - Website: https://wumbolabs.dev
